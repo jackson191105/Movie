@@ -1,0 +1,35 @@
+body{
+font-family:Arial;
+background:#111;
+color:red;
+margin:20 px;
+}
+
+.container{
+display:flex;
+gap:30 px;
+}
+
+.left,.right{
+width:50 %;
+}
+
+.movie{
+padding:10 px;
+margin:10 px;
+background:#222;
+border-radius:8 px;
+}
+
+button{
+margin:3 px;
+padding:8 px;
+cursor:pointer;
+}
+
+.recommend{
+background:#1abc9c;
+padding:10 px;
+margin:10 px;
+border-radius:10 px;
+}
